@@ -17,6 +17,7 @@
   <a href="https://github.com/afffast/skills/actions/workflows/ci.yml"><img src="https://github.com/afffast/skills/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-107a5a" alt="MIT license"></a>
   <a href="https://docs.afffast.com/docs/mcp"><img src="https://img.shields.io/badge/MCP-com.afffast%2Fmcp-107a5a" alt="MCP server"></a>
+  <a href="https://mcptry.com/servers/com.afffast/mcp"><img src="https://mcptry.com/badge/com.afffast/mcp" alt="mcptry status and score"></a>
 </p>
 
 <p align="center">
