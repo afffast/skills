@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://afffast.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.afffast.com/brand/afffast-icon-dark.svg">
-      <img src="https://www.afffast.com/brand/afffast-icon.svg" alt="AffFast" width="72" height="72">
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.afffast.com/brand/afffast-logo-dark.svg">
+      <img src="https://www.afffast.com/brand/afffast-logo.svg" alt="AffFast" width="260" height="60">
     </picture>
   </a>
 </p>
