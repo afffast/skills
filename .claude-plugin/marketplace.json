@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "afffast",
+  "description": "The AffFast plugin for Claude Code: the agent skill and the hosted MCP server of the AffFast API.",
+  "owner": {
+    "name": "AffFast",
+    "email": "support@afffast.com",
+    "url": "https://afffast.com"
+  },
+  "plugins": [
+    {
+      "name": "afffast",
+      "displayName": "AffFast",
+      "source": "./",
+      "description": "Ask about your affiliate revenue, conversions, clicks and programs, make tracked links, and use the AffFast API. Adds the AffFast skill and the hosted MCP server (sign in with OAuth, no API key).",
+      "version": "1.0.0",
+      "author": {
+        "name": "AffFast",
+        "email": "support@afffast.com",
+        "url": "https://afffast.com"
+      },
+      "homepage": "https://docs.afffast.com/docs/ai/claude-code",
+      "repository": "https://github.com/afffast/skills",
+      "license": "MIT",
+      "keywords": [
+        "affiliate",
+        "affiliate-marketing",
+        "affiliate-networks",
+        "conversions",
+        "mcp",
+        "api"
+      ],
+      "category": "productivity",
+      "skills": ["./skills/afffast"],
+      "mcpServers": {
+        "afffast": {
+          "type": "http",
+          "url": "https://api.afffast.com/mcp"
+        }
+      }
+    }
+  ]
+}

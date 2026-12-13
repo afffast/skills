@@ -1,0 +1,42 @@
+# Check the marketplace, the skill and the MCP Registry entry on each push and pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Validate the Claude Code marketplace and plugin
+        run: npx -y @anthropic-ai/claude-code plugin validate . --strict
+
+      - name: Check that the skills CLI finds the skill
+        run: npx -y skills add . --list | tee skills.txt && grep -q 'afffast' skills.txt
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version: stable
+          cache: false
+
+      - name: Validate server.json for the MCP Registry
+        run: |
+          go install github.com/modelcontextprotocol/registry/cmd/publisher@latest
+          "$(go env GOPATH)/bin/publisher" validate

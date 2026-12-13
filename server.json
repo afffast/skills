@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.afffast/mcp",
+  "title": "AffFast",
+  "description": "Read and manage affiliate clicks, conversions, links and payouts from all your networks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.afffast.com",
+  "icons": [
+    {
+      "src": "https://www.afffast.com/brand/afffast-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "light"
+    },
+    {
+      "src": "https://www.afffast.com/brand/afffast-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "light"
+    },
+    {
+      "src": "https://www.afffast.com/brand/afffast-icon-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "dark"
+    },
+    {
+      "src": "https://www.afffast.com/brand/afffast-icon-dark-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "dark"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.afffast.com/mcp"
+    }
+  ]
+}
